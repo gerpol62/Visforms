@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="file" version="2.5" method="upgrade">
+    <name>Visforms  - nl-NL</name>
+    <author>Gerdo Lansing/Gert van de Pol</author>
+    <authorurl>http://www.vi-solutions.de</authorurl>
+	<copyright>Copyright (C)2014 vi-solutions.de. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-3.0.html GNU/GPL</license>
+    <version>5.6.2</version>
+    <creationDate>2026-07-12</creationDate>
+    <description>Dutch translation for Visforms</description>
+	<fileset>
+		<files folder="admin" target="administrator/language/nl-NL">
+			<filename>com_visforms.ini</filename>
+			<filename>com_visforms.sys.ini</filename>
+			<filename>files_vfsubsfiles.sys.ini</filename>
+			<filename>plg_visforms_visforms.ini</filename>
+			<filename>plg_visforms_visforms.sys.ini</filename>
+			<filename>plg_content_visforms.ini</filename>
+			<filename>plg_content_visforms.sys.ini</filename>
+			<filename>plg_visforms_vffrontendwebassets.sys.ini</filename>
+			<filename>plg_visforms_vffrontendwebassets.ini</filename>
+			<filename>plg_editors-xtd_visformfields.ini</filename>
+			<filename>plg_editors-xtd_visformfields.sys.ini</filename>
+			<filename>plg_extension_visforms.sys.ini</filename>
+			<filename>plg_extension_visforms.ini</filename>
+			<filename>plg_visforms_spambotcheck.ini</filename>
+			<filename>plg_visforms_spambotcheck.sys.ini</filename>
+			<filename>plg_content_vfdataview.ini</filename>
+			<filename>plg_content_vfdataview.sys.ini</filename>
+			<filename>plg_content_vfformview.ini</filename>
+			<filename>plg_content_vfformview.sys.ini</filename>
+			<filename>plg_system_visformsdatadelete.ini</filename>
+			<filename>plg_system_visformsdatadelete.sys.ini</filename>
+			<filename>plg_visforms_vfautodeletedata.ini</filename>
+			<filename>plg_visforms_vfautodeletedata.sys.ini</filename>
+			<filename>plg_visforms_vfcustomplugin.ini</filename>
+			<filename>plg_visforms_vfcustomplugin.sys.ini</filename>
+			<filename>plg_visforms_vfcustomredirects.ini</filename>
+			<filename>plg_visforms_vfcustomredirects.sys.ini</filename>
+			<filename>plg_visforms_vfcustommailadr.ini</filename>
+			<filename>plg_visforms_vfcustommailadr.sys.ini</filename>
+			<filename>plg_visforms_vfdelaydoubleregistration.ini</filename>
+			<filename>plg_visforms_vfdelaydoubleregistration.sys.ini</filename>
+			<filename>plg_visforms_vfmailattachments.ini</filename>
+			<filename>plg_visforms_vfmailattachments.sys.ini</filename>
+			<filename>plg_visforms_vfmaxsubmissions.ini</filename>
+			<filename>plg_visforms_vfmaxsubmissions.sys.ini</filename>
+			<filename>plg_visforms_vfdoubleoptin.ini</filename>
+			<filename>plg_visforms_vfdoubleoptin.sys.ini</filename>
+			<filename>plg_actionlog_visforms.ini</filename>
+			<filename>plg_actionlog_visforms.sys.ini</filename>
+			<filename>plg_privacy_visforms.ini</filename>
+			<filename>plg_privacy_visforms.sys.ini</filename>
+			<filename>plg_finder_visforms.ini</filename>
+			<filename>plg_finder_visforms.sys.ini</filename>
+			<filename>plg_pagecache_visforms.ini</filename>
+			<filename>plg_pagecache_visforms.sys.ini</filename>
+			<filename>plg_visforms_vfwebformsfield.ini</filename>
+			<filename>plg_visforms_vfwebformsfield.sys.ini</filename>
+			<filename>plg_visforms_vfwebformsform.ini</filename>
+			<filename>plg_visforms_vfwebformsform.sys.ini</filename>			
+		</files>
+		<files folder="site" target="language/nl-NL">
+			<filename>com_visforms.ini</filename>
+			<filename>mod_visforms.ini</filename>
+			<filename>mod_visforms.sys.ini</filename>
+			<filename>pkg_vfbase.ini</filename>
+			<filename>pkg_vfbase.sys.ini</filename>
+			<filename>pkg_vfsubscription.ini</filename>
+			<filename>pkg_vfsubscription.sys.ini</filename>
+		</files>
+	</fileset>
+</extension>
